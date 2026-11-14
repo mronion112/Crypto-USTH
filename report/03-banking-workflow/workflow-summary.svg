@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 820" role="img" aria-labelledby="title desc">
+  <title id="title">Digital signature banking transaction workflow</title>
+  <desc id="desc">A six-stage transaction flow from requester authentication through canonicalization, authorization and signing, secure transport, signature verification, and replay and business checks. Valid requests are settled; rejected requests are recorded. Both outcomes are audited.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #172b45; }
+      .title { font-size: 26px; font-weight: 700; }
+      .step { fill: #f2f7fc; stroke: #416b94; stroke-width: 2.4; rx: 13; }
+      .step-title { font-size: 19px; font-weight: 700; text-anchor: middle; }
+      .step-body { font-size: 15px; text-anchor: middle; fill: #334155; }
+      .path { fill: none; stroke: #334155; stroke-width: 2.6; marker-end: url(#arrow); }
+      .decision { fill: #fff8e7; stroke: #b7791f; stroke-width: 2.5; }
+      .decision-text { font-size: 17px; font-weight: 700; text-anchor: middle; }
+      .accept { fill: #edf8f0; stroke: #34804a; stroke-width: 2.4; rx: 13; }
+      .reject { fill: #fff1f1; stroke: #b43a3a; stroke-width: 2.4; rx: 13; }
+      .audit { fill: #e9f5f3; stroke: #14776d; stroke-width: 2.4; rx: 13; }
+      .branch-label { font-size: 15px; font-weight: 700; fill: #475569; }
+    </style>
+  </defs>
+
+  <text class="title" x="500" y="42" text-anchor="middle">Digital Signature Transaction Workflow</text>
+
+  <rect class="step" x="40" y="82" width="210" height="132"/>
+  <text class="step-title" x="145" y="116">1. Initiate &amp;</text>
+  <text class="step-title" x="145" y="140">authenticate</text>
+  <text class="step-body" x="145" y="171">Requester identity</text>
+  <text class="step-body" x="145" y="192">Transaction intent</text>
+
+  <rect class="step" x="275" y="82" width="210" height="132"/>
+  <text class="step-title" x="380" y="122">2. Canonicalize</text>
+  <text class="step-body" x="380" y="158">Parties · amount · currency</text>
+  <text class="step-body" x="380" y="181">Timestamp · replay nonce</text>
+
+  <rect class="step" x="510" y="82" width="210" height="132"/>
+  <text class="step-title" x="615" y="122">3. Approve &amp; sign</text>
+  <text class="step-body" x="615" y="158">Authorization policy</text>
+  <text class="step-body" x="615" y="181">Protected HSM key</text>
+
+  <rect class="step" x="745" y="82" width="210" height="132"/>
+  <text class="step-title" x="850" y="122">4. Send signed request</text>
+  <text class="step-body" x="850" y="158">TLS / mTLS transport</text>
+  <text class="step-body" x="850" y="181">Signature travels with data</text>
+
+  <path class="path" d="M250 148 H271"/>
+  <path class="path" d="M485 148 H506"/>
+  <path class="path" d="M720 148 H741"/>
+  <path class="path" d="M850 214 V290"/>
+
+  <rect class="step" x="530" y="290" width="425" height="132"/>
+  <text class="step-title" x="742.5" y="330">5. Verify at receiving bank</text>
+  <text class="step-body" x="742.5" y="366">Certificate path and status · signature validity</text>
+  <text class="step-body" x="742.5" y="390">Same canonical transaction bytes</text>
+
+  <rect class="step" x="45" y="290" width="445" height="132"/>
+  <text class="step-title" x="267.5" y="330">6. Replay and business controls</text>
+  <text class="step-body" x="267.5" y="366">Freshness · duplicate detection · limits</text>
+  <text class="step-body" x="267.5" y="390">Fraud, sanctions, and AML screening</text>
+  <path class="path" d="M530 356 H495"/>
+  <path class="path" d="M267.5 422 V451 H500 V468"/>
+
+  <polygon class="decision" points="500,468 590,514 500,560 410,514"/>
+  <text class="decision-text" x="500" y="510">All checks</text>
+  <text class="decision-text" x="500" y="532">pass?</text>
+
+  <path class="path" d="M500 560 V583 H310 V602"/>
+  <path class="path" d="M500 583 H690 V602"/>
+  <text class="branch-label" x="344" y="578">Yes</text>
+  <text class="branch-label" x="651" y="578">No</text>
+
+  <rect class="accept" x="145" y="602" width="330" height="80"/>
+  <text class="step-title" x="310" y="635">Accept and settle</text>
+  <text class="step-body" x="310" y="660">Ledger update · signed receipt</text>
+
+  <rect class="reject" x="525" y="602" width="330" height="80"/>
+  <text class="step-title" x="690" y="635">Reject and respond</text>
+  <text class="step-body" x="690" y="660">Error reason · incident response</text>
+
+  <path class="path" d="M310 682 V714 H430 V730"/>
+  <path class="path" d="M690 682 V714 H570 V730"/>
+
+  <rect class="audit" x="200" y="730" width="600" height="72"/>
+  <text class="step-title" x="500" y="759">Audit both outcomes</text>
+  <text class="step-body" x="500" y="783">Transaction · signature · decision · timestamp · evidence</text>
+</svg>

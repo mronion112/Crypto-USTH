@@ -1,12 +1,10 @@
+> UNIVERSITY OF SCIENCE AND TECHNOLOGY OF HANOI<br>
+> DEPARTMENT OF INFORMATION AND COMMUNICATION TECHNOLOGY
+
 # Digital Signature Algorithms and Their Resistance to Attacks in Banking
 
-> Consolidated review draft<br>
-> University: [To be completed]<br>
-> Faculty/Department: [To be completed]<br>
-> Course: [To be completed]<br>
-> Lecturer: [To be completed]<br>
-> Group: [To be completed]<br>
-> Date: [To be completed]
+> Introduction to Cryptography<br>
+> Course Project Report
 
 ## Team members
 
@@ -20,22 +18,24 @@
 | Nguyễn Quang Vũ Hoàng | Testing and performance implementation |
 | Nguyễn Hoàng Anh | Introduction, testing analysis, Conclusion, References, and report integration |
 
+> Hanoi, November 2026
+
 ## Table of contents
 
-1. [Introduction](#1-introduction)
-2. [Cryptographic Algorithms](#2-cryptographic-algorithms)
-   - [2.1 Ed25519](#21-ed25519)
-   - [2.2 SM2](#22-sm2)
-   - [2.3 RSA-2048 and RSA-4096 (RSA-PSS)](#23-rsa-2048-and-rsa-4096-rsa-pss)
-   - [2.4 ECDSA](#24-ecdsa)
-   - [2.5 Post-Quantum Cryptography — ML-DSA](#25-post-quantum-cryptography--ml-dsa)
-3. [Mechanism of Operation — Banking Workflow](#3-mechanism-of-operation--banking-workflow)
-4. [Testing and Performance Analysis](#4-testing-and-performance-analysis)
-   - [4.1 Test Cases and Experimental Setup](#41-test-cases-and-experimental-setup)
-   - [4.2 CPU/GPU Key-Recovery Benchmark](#42-cpugpu-key-recovery-benchmark)
-   - [4.3 Quantum Computer — Theoretical Analysis](#43-quantum-computer--theoretical-analysis)
-5. [Conclusion and Future Work](#5-conclusion-and-future-work)
-6. [References](#6-references)
+- [1 Introduction](#1-introduction)
+- [2 Cryptographic Algorithms](#2-cryptographic-algorithms)
+    - [2.1 Ed25519](#21-ed25519)
+    - [2.2 SM2](#22-sm2)
+    - [2.3 RSA-2048 and RSA-4096 (RSA-PSS)](#23-rsa-2048-and-rsa-4096-rsa-pss)
+    - [2.4 ECDSA](#24-ecdsa)
+    - [2.5 Post-Quantum Cryptography — ML-DSA](#25-post-quantum-cryptography-ml-dsa)
+- [3 Mechanism of Operation — Banking Workflow](#3-mechanism-of-operation-banking-workflow)
+- [4 Testing and Performance Analysis](#4-testing-and-performance-analysis)
+    - [4.1 Test Cases and Experimental Setup](#41-test-cases-and-experimental-setup)
+    - [4.2 CPU/GPU Key-Recovery Benchmark](#42-cpugpu-key-recovery-benchmark)
+    - [4.3 Quantum Computer — Theoretical Analysis](#43-quantum-computer-theoretical-analysis)
+- [5 Conclusion and Future Work](#5-conclusion-and-future-work)
+- [6 References](#6-references)
 
 ---
 
@@ -1083,9 +1083,9 @@ The end-to-end transaction lifecycle is partitioned into seven sequential phases
 
 Figure 3.2 details the complete workflow architecture.
 
-![Figure 3.2: Detailed End-to-End Cryptographic Banking Transaction Workflow](03-banking-workflow/workflow.svg)
+![Figure 3.2: Digital Signature Banking Transaction Workflow](03-banking-workflow/workflow-summary.svg)
 
-*Figure 3.2. Detailed End-to-End Cryptographic Banking Transaction Workflow.*
+*Figure 3.2. Digital Signature Banking Transaction Workflow.*
 
 ### 3.2.1 Phase 1: Transaction Initiation and Requester Authentication
 
